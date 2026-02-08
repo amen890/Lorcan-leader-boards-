@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EHPSA - LORCAN Leader Boards</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/main.css">
+    <link rel="stylesheet" href="../styles/navigation.css">
+    <script src="/_sdk/element_sdk.js" defer></script>
+    <script src="/_sdk/data_sdk.js" defer></script>
+</head>
+<body class="gradient-bg">
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-brand">
+                <div class="logo-circle">L</div>
+                <div>
+                    <div class="brand-text">LORCAN Leader Boards</div>
+                    <div class="logo-badge">Est.2020</div>
+                </div>
+            </a>
+            
+            <div class="nav-links">
+                <a href="../index.html" class="nav-link">Home</a>
+                <a href="../associations.html" class="nav-link active">Associations</a>
+                <a href="../contact.html" class="nav-link">Contact</a>
+                <a href="../join.html" class="nav-join-btn">Join Us</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                ☰
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-links">
+                <a href="../index.html" class="mobile-menu-link">Home</a>
+                <a href="../associations.html" class="mobile-menu-link active">Associations</a>
+                <a href="../contact.html" class="mobile-menu-link">Contact</a>
+                <a href="../join.html" class="mobile-menu-link">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="page-wrapper">
+        <section class="section-padding" style="padding-top: 6rem;">
+            <div class="container">
+                <!-- Header -->
+                <div class="text-center mb-5">
+                    <div class="icon-circle icon-circle-ehpsa" style="width: 96px; height: 96px; font-size: 3rem;">🏥</div>
+                    <h1 class="mt-4">EHPSA</h1>
+                    <p style="font-size: 1.25rem; color: rgba(232,232,232,0.8);">
+                        Ethiopian Health Professionals Students' Association
+                    </p>
+                </div>
+
+                <!-- Goal, Mission, Vision -->
+                <div class="grid grid-3 mb-5" style="gap: 1.5rem;">
+                    <div class="card-gradient">
+                        <h3 class="lorcan-accent mb-3">🎯 Goal</h3>
+                        <p>To create a unified platform for all health professionals students to collaborate, learn, and advocate for better healthcare systems in Ethiopia.</p>
+                    </div>
+                    <div class="card-gradient">
+                        <h3 class="lorcan-accent mb-3">🚀 Mission</h3>
+                        <p>Empowering health professionals students through education, advocacy, and community engagement to become agents of positive change in healthcare.</p>
+                    </div>
+                    <div class="card-gradient">
+                        <h3 class="lorcan-accent mb-3">👁️ Vision</h3>
+                        <p>A healthier Ethiopia where every health professional student contributes meaningfully to accessible, quality healthcare for all.</p>
+                    </div>
+                </div>
+
+                <!-- Programs & Events -->
+                <div class="card-gradient mb-5">
+                    <h2 class="mb-4">📅 Programs & Events</h2>
+                    <div class="grid grid-2" style="gap: 1rem;">
+                        <div style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.25rem;">
+                            <h4 class="lorcan-accent mb-2">Annual Health Summit</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Bringing together students from all health disciplines for knowledge exchange.
+                            </p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.25rem;">
+                            <h4 class="lorcan-accent mb-2">Community Health Outreach</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Regular health screenings and education in underserved communities.
+                            </p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.25rem;">
+                            <h4 class="lorcan-accent mb-2">Research Symposium</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Platform for students to present their research and innovations.
+                            </p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.05); border-radius: 12px; padding: 1.25rem;">
+                            <h4 class="lorcan-accent mb-2">Leadership Workshops</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Monthly sessions on healthcare leadership and management.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Structure & Roles -->
+                <div class="card-gradient mb-5">
+                    <h2 class="mb-4">🏛️ Structure & Roles</h2>
+                    <div class="grid grid-3" style="gap: 2rem;">
+                        <div>
+                            <h4 class="lorcan-accent mb-3">Leadership Board</h4>
+                            <ul style="color: rgba(232,232,232,0.7); font-size: 0.9rem; list-style: none; padding-left: 0;">
+                                <li style="margin-bottom: 0.5rem;">• President</li>
+                                <li style="margin-bottom: 0.5rem;">• Vice President</li>
+                                <li style="margin-bottom: 0.5rem;">• Secretary General</li>
+                                <li style="margin-bottom: 0.5rem;">• Treasurer</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="lorcan-accent mb-3">Committees</h4>
+                            <ul style="color: rgba(232,232,232,0.7); font-size: 0.9rem; list-style: none; padding-left: 0;">
+                                <li style="margin-bottom: 0.5rem;">• Academic Affairs</li>
+                                <li style="margin-bottom: 0.5rem;">• Public Health</li>
+                                <li style="margin-bottom: 0.5rem;">• Research & Innovation</li>
+                                <li style="margin-bottom: 0.5rem;">• External Relations</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="lorcan-accent mb-3">Member Representation</h4>
+                            <ul style="color: rgba(232,232,232,0.7); font-size: 0.9rem; list-style: none; padding-left: 0;">
+                                <li style="margin-bottom: 0.5rem;">• University Representatives</li>
+                                <li style="margin-bottom: 0.5rem;">• Department Liaisons</li>
+                                <li style="margin-bottom: 0.5rem;">• Regional Coordinators</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Achievements & Impact -->
+                <div class="grid grid-2 mb-5" style="gap: 1.5rem;">
+                    <div class="card-gradient">
+                        <h2 class="mb-4">🏆 Achievements</h2>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">✓</span>
+                                <span>Trained 5,000+ students in healthcare leadership</span>
+                            </li>
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">✓</span>
+                                <span>Organized 20+ national health conferences</span>
+                            </li>
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">✓</span>
+                                <span>Published 50+ student research papers</span>
+                            </li>
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">✓</span>
+                                <span>Established partnerships with 10+ international organizations</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="card-gradient">
+                        <h2 class="mb-4">💫 Impact</h2>
+                        <ul style="list-style: none; padding-left: 0;">
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">→</span>
+                                <span>Reached 100,000+ community members through outreach</span>
+                            </li>
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">→</span>
+                                <span>Improved health literacy in 50+ communities</span>
+                            </li>
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">→</span>
+                                <span>Advocated for policy changes in healthcare education</span>
+                            </li>
+                            <li style="margin-bottom: 0.75rem; display: flex; align-items: flex-start; gap: 0.75rem;">
+                                <span class="lorcan-accent">→</span>
+                                <span>Created employment opportunities for graduates</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Leaders -->
+                <div class="card-gradient mb-5">
+                    <h2 class="mb-4">👥 Our Leaders</h2>
+                    <div class="grid grid-4" style="gap: 1.5rem;">
+                        <div class="leader-card">
+                            <div class="leader-avatar">👤</div>
+                            <h4>Dr. Abebe Kebede</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">President</p>
+                        </div>
+                        <div class="leader-card">
+                            <div class="leader-avatar">👤</div>
+                            <h4>Sara Tesfaye</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">Vice President</p>
+                        </div>
+                        <div class="leader-card">
+                            <div class="leader-avatar">👤</div>
+                            <h4>Yonas Hailu</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">Secretary General</p>
+                        </div>
+                        <div class="leader-card">
+                            <div class="leader-avatar">👤</div>
+                            <h4>Hanna Bekele</h4>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">Treasurer</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact & Social -->
+                <div class="grid grid-2 mb-5" style="gap: 1.5rem;">
+                    <div class="card-gradient">
+                        <h2 class="mb-4">📞 Contact & Membership</h2>
+                        <div style="color: rgba(232,232,232,0.8);">
+                            <p style="margin-bottom: 1rem;">
+                                <span style="font-weight: 600; color: #1a73e8;">Email:</span> ehpsa@lorcan.org
+                            </p>
+                            <p style="margin-bottom: 1rem;">
+                                <span style="font-weight: 600; color: #1a73e8;">Phone:</span> +251 911 234 567
+                            </p>
+                            <p style="margin-bottom: 1rem;">
+                                <span style="font-weight: 600; color: #1a73e8;">Membership Fee:</span> 200 ETB/year (Students)
+                            </p>
+                        </div>
+                    </div>
+                    <div class="card-gradient">
+                        <h2 class="mb-4">🌐 Social Media</h2>
+                        <div class="flex" style="gap: 1rem;">
+                            <a href="#" class="social-icon">📘</a>
+                            <a href="#" class="social-icon">📸</a>
+                            <a href="#" class="social-icon">🐦</a>
+                            <a href="#" class="social-icon">💼</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Back Button -->
+                <div class="text-center mt-5">
+                    <a href="../associations.html" class="lorcan-btn lorcan-btn-secondary">
+                        ← Back to Associations
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="lorcan-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="flex items-center mb-3" style="gap: 12px;">
+                        <div class="logo-circle">L</div>
+                        <div>
+                            <div class="brand-text">LORCAN</div>
+                            <div class="logo-badge">Est.2020</div>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                        Empowering healthcare leaders across Ethiopia and beyond.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="../index.html" class="footer-link">Home</a></li>
+                        <li><a href="../associations.html" class="footer-link">Associations</a></li>
+                        <li><a href="../contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="../join.html" class="footer-link">Join Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Associations</h4>
+                    <ul class="footer-links">
+                        <li><a href="ehpsa.html" class="footer-link">EHPSA</a></li>
+                        <li><a href="emsa.html" class="footer-link">EMSA</a></li>
+                        <li><a href="scora.html" class="footer-link">SCORA</a></li>
+                        <li><a href="edsa.html" class="footer-link">EDSA</a></li>
+                        <li><a href="lordental.html" class="footer-link">LOR-DENTAL ASCENT</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📸</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>© 2024 LORCAN Leader Boards. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../scripts/navigation.js"></script>
+    <script src="../scripts/main.js"></script>
+</body>
+</html>

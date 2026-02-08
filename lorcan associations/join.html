@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join Us - LORCAN Leader Boards</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/navigation.css">
+    <script src="/_sdk/element_sdk.js" defer></script>
+    <script src="/_sdk/data_sdk.js" defer></script>
+</head>
+<body class="gradient-bg">
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <div class="logo-circle">L</div>
+                <div>
+                    <div class="brand-text">LORCAN Leader Boards</div>
+                    <div class="logo-badge">Est.2020</div>
+                </div>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="associations.html" class="nav-link">Associations</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="join.html" class="nav-link active">Join Us</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                ☰
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-links">
+                <a href="index.html" class="mobile-menu-link">Home</a>
+                <a href="associations.html" class="mobile-menu-link">Associations</a>
+                <a href="contact.html" class="mobile-menu-link">Contact</a>
+                <a href="join.html" class="mobile-menu-link active">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="page-wrapper">
+        <!-- Join Page -->
+        <section class="section-padding" style="padding-top: 6rem;">
+            <div class="container" style="max-width: 1000px;">
+                <div class="text-center mb-5">
+                    <h1 class="mb-3">Join <span class="lorcan-accent">Our Network</span></h1>
+                    <p style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem; color: rgba(232,232,232,0.8);">
+                        Become part of a thriving community of healthcare leaders and unlock your potential.
+                    </p>
+                </div>
+
+                <!-- Benefits Section -->
+                <div class="mb-5">
+                    <h2 class="text-center mb-4">Promising <span class="lorcan-accent">Advantages</span></h2>
+                    <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                        <div class="card-gradient">
+                            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🎓</div>
+                            <h3 class="mb-2">Academic Growth</h3>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Access exclusive workshops, seminars, and educational resources to excel in your studies.
+                            </p>
+                        </div>
+                        <div class="card-gradient">
+                            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🌍</div>
+                            <h3 class="mb-2">Global Exposure</h3>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Connect with international organizations and participate in exchange programs worldwide.
+                            </p>
+                        </div>
+                        <div class="card-gradient">
+                            <div style="font-size: 2.5rem; margin-bottom: 1rem;">💼</div>
+                            <h3 class="mb-2">Career Opportunities</h3>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Access job boards, internships, and mentorship programs to advance your career.
+                            </p>
+                        </div>
+                        <div class="card-gradient">
+                            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🤝</div>
+                            <h3 class="mb-2">Networking</h3>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Build lasting connections with peers, professionals, and industry leaders.
+                            </p>
+                        </div>
+                        <div class="card-gradient">
+                            <div style="font-size: 2.5rem; margin-bottom: 1rem;">🏆</div>
+                            <h3 class="mb-2">Recognition</h3>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Earn certificates and awards that enhance your professional profile.
+                            </p>
+                        </div>
+                        <div class="card-gradient">
+                            <div style="font-size: 2.5rem; margin-bottom: 1rem;">❤️</div>
+                            <h3 class="mb-2">Community Impact</h3>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                                Contribute to meaningful projects that improve healthcare in your community.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Membership Fees -->
+                <div class="card-gradient mb-5">
+                    <h2 class="text-center mb-4">💳 Membership Fees</h2>
+                    <div class="grid grid-3" style="gap: 1.5rem;">
+                        <div style="background: rgba(255,255,255,0.05); border-radius: 15px; padding: 1.5rem; text-align: center;">
+                            <h3 class="mb-2">Student Member</h3>
+                            <div class="stats-number" style="font-size: 2.5rem;">100-200 ETB</div>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">Per year, varies by association</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.05); border-radius: 15px; padding: 1.5rem; text-align: center; border: 2px solid rgba(255, 179, 0, 0.5);">
+                            <h3 class="mb-2">Professional Member</h3>
+                            <div class="stats-number" style="font-size: 2.5rem;">250-500 ETB</div>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">Full access to all benefits</p>
+                        </div>
+                        <div style="background: rgba(255,255,255,0.05); border-radius: 15px; padding: 1.5rem; text-align: center;">
+                            <h3 class="mb-2">Institutional Partner</h3>
+                            <div class="stats-number" style="font-size: 2.5rem;">Contact Us</div>
+                            <p style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">Custom partnership packages</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Application Form -->
+                <div class="card-gradient">
+                    <h2 class="mb-4">📋 Apply for Membership</h2>
+                    <form id="membership-form" onsubmit="handleMembershipSubmit(event)" class="lorcan-form">
+                        <div class="grid grid-2" style="gap: 1rem; margin-bottom: 1rem;">
+                            <div class="form-group">
+                                <label for="member-name" class="form-label">Full Name</label>
+                                <input type="text" id="member-name" class="form-input lorcan-input" placeholder="Your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="member-email" class="form-label">Email Address</label>
+                                <input type="email" id="member-email" class="form-input lorcan-input" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        
+                        <div class="grid grid-2" style="gap: 1rem; margin-bottom: 1rem;">
+                            <div class="form-group">
+                                <label for="member-phone" class="form-label">Phone Number</label>
+                                <input type="tel" id="member-phone" class="form-input lorcan-input" placeholder="+251 9XX XXX XXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="member-university" class="form-label">University/Institution</label>
+                                <input type="text" id="member-university" class="form-input lorcan-input" placeholder="Your university" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <label for="member-association" class="form-label">Association of Interest</label>
+                            <select id="member-association" class="form-input lorcan-input" required style="appearance: none; background: rgba(255,255,255,0.05); color: #e8e8e8;">
+                                <option value="" style="background: #0a0a1a;">Select an association</option>
+                                <option value="EHPSA" style="background: #0a0a1a;">EHPSA - Health Professionals</option>
+                                <option value="EMSA" style="background: #0a0a1a;">EMSA - Medical Students</option>
+                                <option value="SCORA" style="background: #0a0a1a;">SCORA - Reproductive Health</option>
+                                <option value="EDSA" style="background: #0a0a1a;">EDSA - Dental Students</option>
+                                <option value="LOR-DENTAL" style="background: #0a0a1a;">LOR-DENTAL ASCENT</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group" style="margin-bottom: 1.5rem;">
+                            <label for="member-reason" class="form-label">Why do you want to join?</label>
+                            <textarea id="member-reason" class="form-input lorcan-input form-textarea" rows="4" placeholder="Tell us about yourself and your interest..." required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="lorcan-btn lorcan-btn-primary" style="width: 100%;">
+                            Submit Application
+                        </button>
+                    </form>
+                    
+                    <div id="membership-success" class="lorcan-success" style="display: none;">
+                        ✓ Thank you! Your application has been submitted. We'll contact you soon.
+                    </div>
+                </div>
+
+                <!-- Back to Home Button -->
+                <div class="text-center mt-5">
+                    <a href="index.html" class="lorcan-btn lorcan-btn-secondary">
+                        ← Back to Home
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="lorcan-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="flex items-center mb-3" style="gap: 12px;">
+                        <div class="logo-circle">L</div>
+                        <div>
+                            <div class="brand-text">LORCAN</div>
+                            <div class="logo-badge">Est.2020</div>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                        Empowering healthcare leaders across Ethiopia and beyond.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="associations.html" class="footer-link">Associations</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="join.html" class="footer-link">Join Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Associations</h4>
+                    <ul class="footer-links">
+                        <li><a href="associations/ehpsa.html" class="footer-link">EHPSA</a></li>
+                        <li><a href="associations/emsa.html" class="footer-link">EMSA</a></li>
+                        <li><a href="associations/scora.html" class="footer-link">SCORA</a></li>
+                        <li><a href="associations/edsa.html" class="footer-link">EDSA</a></li>
+                        <li><a href="associations/lordental.html" class="footer-link">LOR-DENTAL ASCENT</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📸</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>© 2024 LORCAN Leader Boards. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/navigation.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>

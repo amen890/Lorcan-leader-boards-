@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Associations - LORCAN Leader Boards</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Source+Sans+Pro:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/navigation.css">
+    <script src="/_sdk/element_sdk.js" defer></script>
+    <script src="/_sdk/data_sdk.js" defer></script>
+</head>
+<body class="gradient-bg">
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-brand">
+                <div class="logo-circle">L</div>
+                <div>
+                    <div class="brand-text">LORCAN Leader Boards</div>
+                    <div class="logo-badge">Est.2020</div>
+                </div>
+            </a>
+            
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="associations.html" class="nav-link active">Associations</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="join.html" class="nav-join-btn">Join Us</a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                ☰
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <div class="mobile-menu-links">
+                <a href="index.html" class="mobile-menu-link">Home</a>
+                <a href="associations.html" class="mobile-menu-link active">Associations</a>
+                <a href="contact.html" class="mobile-menu-link">Contact</a>
+                <a href="join.html" class="mobile-menu-link">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="page-wrapper">
+        <!-- Associations Overview -->
+        <section class="section-padding" style="padding-top: 6rem;">
+            <div class="container">
+                <div class="text-center mb-5">
+                    <h1 class="mb-3">Our <span class="lorcan-accent">Associations</span></h1>
+                    <p style="max-width: 600px; margin: 0 auto 2rem; font-size: 1.1rem; color: rgba(232,232,232,0.8);">
+                        Discover the diverse healthcare student associations under the LORCAN Leader Boards umbrella
+                    </p>
+                </div>
+
+                <!-- Associations Grid -->
+                <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
+                    <!-- EHPSA Card -->
+                    <a href="associations/ehpsa.html" class="association-card">
+                        <div class="icon-circle icon-circle-ehpsa">🏥</div>
+                        <h3 class="text-center mb-2">EHPSA</h3>
+                        <p class="text-center mb-3" style="color: rgba(232,232,232,0.7);">
+                            Ethiopian Health Professionals Students' Association
+                        </p>
+                        <p class="text-center" style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">
+                            Uniting health professionals students across all disciplines for better healthcare outcomes.
+                        </p>
+                    </a>
+
+                    <!-- EMSA Card -->
+                    <a href="associations/emsa.html" class="association-card">
+                        <div class="icon-circle icon-circle-emsa">⚕️</div>
+                        <h3 class="text-center mb-2">EMSA</h3>
+                        <p class="text-center mb-3" style="color: rgba(232,232,232,0.7);">
+                            Ethiopian Medical Students' Association
+                        </p>
+                        <p class="text-center" style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">
+                            Advancing medical education and advocacy for future physicians.
+                        </p>
+                    </a>
+
+                    <!-- SCORA Card -->
+                    <a href="associations/scora.html" class="association-card">
+                        <div class="icon-circle icon-circle-scora">❤️</div>
+                        <h3 class="text-center mb-2">SCORA</h3>
+                        <p class="text-center mb-3" style="color: rgba(232,232,232,0.7);">
+                            Standing Committee on Reproductive Health including AIDS
+                        </p>
+                        <p class="text-center" style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">
+                            Championing reproductive health awareness and HIV/AIDS education.
+                        </p>
+                    </a>
+
+                    <!-- EDSA Card -->
+                    <a href="associations/edsa.html" class="association-card">
+                        <div class="icon-circle icon-circle-edsa">🎓</div>
+                        <h3 class="text-center mb-2">EDSA</h3>
+                        <p class="text-center mb-3" style="color: rgba(232,232,232,0.7);">
+                            Ethiopian Dental Students' Association
+                        </p>
+                        <p class="text-center" style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">
+                            Promoting excellence in dental education and oral health awareness.
+                        </p>
+                    </a>
+
+                    <!-- LOR-DENTAL ASCENT Card -->
+                    <a href="associations/lordental.html" class="association-card">
+                        <div class="icon-circle icon-circle-lordental">🦷</div>
+                        <h3 class="text-center mb-2">LOR-DENTAL ASCENT</h3>
+                        <p class="text-center mb-3" style="color: rgba(232,232,232,0.7);">
+                            Lorcan Dental Advancement & Excellence Network
+                        </p>
+                        <p class="text-center" style="font-size: 0.9rem; color: rgba(232,232,232,0.6);">
+                            Elevating dental practice standards through innovation and collaboration.
+                        </p>
+                    </a>
+                </div>
+
+                <!-- Back to Home Button -->
+                <div class="text-center mt-5">
+                    <a href="index.html" class="lorcan-btn lorcan-btn-secondary">
+                        ← Back to Home
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="lorcan-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <div class="flex items-center mb-3" style="gap: 12px;">
+                        <div class="logo-circle">L</div>
+                        <div>
+                            <div class="brand-text">LORCAN</div>
+                            <div class="logo-badge">Est.2020</div>
+                        </div>
+                    </div>
+                    <p style="font-size: 0.9rem; color: rgba(232,232,232,0.7);">
+                        Empowering healthcare leaders across Ethiopia and beyond.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="associations.html" class="footer-link">Associations</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="join.html" class="footer-link">Join Us</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Associations</h4>
+                    <ul class="footer-links">
+                        <li><a href="associations/ehpsa.html" class="footer-link">EHPSA</a></li>
+                        <li><a href="associations/emsa.html" class="footer-link">EMSA</a></li>
+                        <li><a href="associations/scora.html" class="footer-link">SCORA</a></li>
+                        <li><a href="associations/edsa.html" class="footer-link">EDSA</a></li>
+                        <li><a href="associations/lordental.html" class="footer-link">LOR-DENTAL ASCENT</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">📘</a>
+                        <a href="#" class="social-icon">📸</a>
+                        <a href="#" class="social-icon">🐦</a>
+                        <a href="#" class="social-icon">💼</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-copyright">
+                <p>© 2024 LORCAN Leader Boards. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/navigation.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
